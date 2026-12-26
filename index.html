@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Servis rutin New NMAX</title>
+<meta name="claude:search" content="Catatan dan pengingat servis rutin untuk Yamaha New NMAX, berbahasa Indonesia. Isi kilometer motor, lihat komponen yang sudah waktunya diservis pada gambar skuter, lalu catat tiap servis beserta biaya dan bengkelnya. Tampilan gelap biru tua dengan gambar motor besar. Disebut juga buku servis motor, maintenance tracker, atau pengingat ganti oli.">
+<link rel="apple-touch-icon" href="icon.png"><link rel="icon" href="icon.png">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Servis NMAX"><meta name="theme-color" content="#13247f">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0a1030;--ink:#eef0ff;--dim:#aab2dc;--line:#2b3568;--soft:#141c49;--blue:#8fa3ff;--band:#13247f;--late:#ff8a6e;--soon:#ffc857;--btn:#3a57ef}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Saira,"Segoe UI",sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(32px,5vw,50px);line-height:1.05;font-weight:700}h2{font-size:clamp(25px,3vw,34px);line-height:1.1}h3{font-size:18px;line-height:1.25}
+button,input,textarea,select{font:inherit;color:inherit}
+button{min-height:44px;padding:8px 18px;border:1px solid var(--line);border-radius:8px;background:transparent;cursor:pointer;font-weight:600}
+button.go{background:var(--btn);border-color:var(--btn);color:#fff}button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid #ff6a3d;outline-offset:2px}
+input,textarea{width:100%;min-height:44px;font-size:16px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+label{display:block;font-size:15px;font-weight:500}label>input,label>textarea{margin-top:4px;font-weight:400}
+.top{background:var(--band);color:#fff;padding-bottom:0;overflow:hidden}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px;align-items:end}
+.say{padding-bottom:40px;display:grid;gap:18px}.say p{max-width:42ch}
+.odo{display:flex;align-items:flex-end;gap:10px;flex-wrap:wrap}.odo label{flex:1 1 170px;max-width:230px}
+.odo input{background:#fff;color:#10163a;border-color:#fff;font-size:26px;font-weight:600;font-variant-numeric:tabular-nums}
+.odo button{background:#ff6a3d;border-color:#ff6a3d;color:#1a0a04;min-height:57px}
+.top :focus-visible{outline-color:#fff}
+.moto{display:block;overflow:visible;width:100%;height:auto}
+.pin{cursor:pointer}.pin text{font:600 15px Saira,sans-serif;fill:#10163a}.pin:focus-visible{outline:none}.pin:focus-visible rect{stroke:#ff6a3d;stroke-width:4}
+.head{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:end;margin-bottom:20px}
+.acts{display:flex;flex-wrap:wrap;gap:8px}
+.row{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr) auto;gap:8px 24px;align-items:center;padding:16px 0;border-top:1px solid var(--line);scroll-margin-top:20px}
+.row small,.log small{color:var(--dim);font-size:14px;display:block}
+.bar{height:10px;border-radius:5px;background:var(--soft);overflow:hidden;margin-bottom:5px}.bar i{display:block;height:100%;background:var(--blue)}
+.st{font-weight:600}.late .st{color:var(--late)}.late i{background:var(--late)}.soon .st{color:var(--soon)}.soon i{background:var(--soon)}
+.soft{background:var(--soft)}.soft input{background:var(--bg)}
+.tot{display:flex;flex-wrap:wrap;gap:12px 48px;margin:0 0 20px}.tot b{display:block;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}
+.log{display:grid;grid-template-columns:170px minmax(0,1fr) auto;gap:8px 24px;padding:16px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}
+.log .acts button{padding:6px 12px}
+.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:28px}.tips p{margin-top:6px}
+dialog{width:min(620px,calc(100vw - 24px));max-height:92dvh;overflow:auto;border:0;border-radius:14px;padding:24px;background:var(--bg);color:var(--ink)}dialog::backdrop{background:#060a24b8}
+dialog form{display:grid;gap:16px;margin-top:16px}.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+fieldset{border:0;padding:0;margin:0}legend{padding:0;font-weight:500;font-size:15px}
+.ck{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:0 12px}.ck label{display:flex;gap:10px;align-items:center;min-height:44px}.ck input{width:20px;min-height:20px;margin:0;accent-color:var(--btn);flex:none}
+.iv{display:grid;grid-template-columns:minmax(0,1fr) 105px 90px;gap:8px 10px;align-items:center}.err{color:var(--late);font-weight:600}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);display:flex;gap:14px;align-items:center;background:#10163a;color:#fff;border:1px solid #5264b8;border-radius:10px;padding:8px 16px;width:max-content;max-width:calc(100vw - 32px);z-index:5}#toast[hidden]{display:none}#toast button{border-color:#8fa3ff}
+#note{padding:12px max(5vw,16px);background:#4a1a10;color:#ffd9cd}#note[hidden]{display:none}
+footer{background:var(--band);color:#fff}footer p{max-width:80ch}
+@media(max-width:680px){.hero{grid-template-columns:minmax(0,1fr);gap:0}.say{padding-bottom:12px}.row{grid-template-columns:minmax(0,1fr) auto}.row .m{grid-column:1/-1;grid-row:2}.log{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.pin text{font-size:19px}}
+</style></head><body>
+<div id="note" role="status" hidden></div>
+<header class="band top"><div class="in hero">
+<div class="say"><h1>Servis rutin New NMAX</h1><p id="lead">Isi angka kilometer di spidometer untuk melihat servis berikutnya.</p>
+<form class="odo" id="fOdo"><label for="odo">Kilometer sekarang<input id="odo" inputmode="numeric" autocomplete="off" placeholder="0"></label><button id="bOdo">Perbarui</button></form></div>
+<svg class="moto" id="moto" viewBox="0 0 700 440" role="group" aria-label="Gambar skuter dengan status komponen">
+<defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f7f9ff"/><stop offset="1" stop-color="#b9c4ee"/></linearGradient><linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#3a4270"/><stop offset="1" stop-color="#141937"/></linearGradient><linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#dfe7ff" stop-opacity=".85"/><stop offset="1" stop-color="#8fa6ff" stop-opacity=".45"/></linearGradient></defs>
+<rect x="-3000" y="404" width="6000" height="36" fill="#0b1c80"/><ellipse cx="355" cy="408" rx="290" ry="10" fill="#07125a"/>
+<g id="wheels"></g>
+<path d="M150 330 L330 300 L345 350 L190 362Z" fill="url(#g2)"/><circle cx="200" cy="338" r="30" fill="#4b5589"/><circle cx="200" cy="338" r="17" fill="#2a3160"/><circle cx="296" cy="326" r="24" fill="#4b5589"/><circle cx="296" cy="326" r="12" fill="#2a3160"/>
+<path d="M120 238 L152 332" stroke="#ff6a3d" stroke-width="13" stroke-linecap="round"/><path d="M120 238 L152 332" stroke="#10163a" stroke-width="13" stroke-dasharray="4 8"/>
+<path d="M512 190 L566 338" stroke="#8d99cf" stroke-width="16" stroke-linecap="round"/><path d="M518 190 L572 338" stroke="#c9d2f7" stroke-width="4"/>
+<path d="M222 268 C270 290 300 318 330 346 L452 346 C480 340 492 316 500 286 L470 250 C440 296 400 300 352 292 C320 282 300 262 280 240Z" fill="url(#g2)"/>
+<path d="M66 214 C110 188 190 190 262 204 C312 214 338 246 366 268 C400 286 440 276 462 240 L486 160 C500 138 528 140 548 160 L588 214 C598 232 590 246 572 248 L530 256 C512 306 490 326 452 330 L352 330 C318 296 268 274 206 268 L112 252 C86 246 66 234 66 214Z" fill="url(#g1)"/>
+<path d="M112 252 L206 268 C268 274 318 296 352 330 L452 330 C490 326 512 306 530 256 L508 252 C492 288 470 304 440 306 L364 306 C320 268 262 250 200 246Z" fill="#8494d6"/>
+<path d="M92 206 C130 176 176 176 214 184 C244 168 300 178 340 206 C352 216 350 228 336 230 C290 226 262 212 210 210Z" fill="#141937"/><path d="M110 200 C140 184 178 182 212 191 C244 178 290 186 322 206" fill="none" stroke="#5a659f" stroke-width="3"/>
+<path d="M66 214 L104 206 L112 222 L72 228Z" fill="#ff5a36"/>
+<path d="M500 150 C500 110 512 82 540 56 C552 84 562 120 560 172Z" fill="url(#g3)" stroke="#e7ecff" stroke-width="2"/>
+<path d="M452 142 L512 132 L520 148 L470 156Z" fill="#141937"/><path d="M438 146 L470 142" stroke="#10163a" stroke-width="13" stroke-linecap="round"/><path d="M494 134 L486 98" stroke="#10163a" stroke-width="5"/><path d="M462 82 L498 76 L500 100 L468 104Z" fill="#10163a"/>
+<path d="M548 178 L586 212 L560 220 L540 200Z" fill="#fff8d8" stroke="#10163a" stroke-width="3"/><path d="M588 214 L1500 70 L1500 400Z" fill="#fff3bf" opacity=".22"/>
+<path d="M510 300 C530 256 600 250 640 300 C606 282 556 282 526 310Z" fill="url(#g1)"/>
+<path d="M150 352 L62 330 C52 328 50 312 62 312 L170 326Z" fill="#a4afd9" stroke="#10163a" stroke-width="2"/>
+<g id="pins"></g></svg>
+</div></header>
+<main>
+<section class="band"><div class="in"><div class="head"><h2>Jadwal servis</h2><div class="acts"><button class="go" id="bLog">Catat servis</button><button id="bSet">Atur interval</button></div></div><div id="rows"></div></div></section>
+<section class="band soft"><div class="in"><div class="head"><h2>Riwayat</h2><div class="acts"><input id="q" type="search" placeholder="Cari komponen atau bengkel" aria-label="Cari riwayat" style="width:260px;flex:1 1 200px"><button id="bCopy">Salin riwayat</button><button id="bSave" hidden>Cadangkan</button><button id="bLoad" hidden>Pulihkan</button><input id="fLoad" type="file" accept=".json,application/json" aria-label="Pilih file cadangan" hidden></div></div><div class="tot" id="tot"></div><div id="logs"></div></div></section>
+<section class="band"><div class="in"><h2 style="margin-bottom:22px">Cek sendiri di rumah</h2><div class="tips">
+<div><h3>Sebelum berkendara: ban</h3><p>Ukur tekanan saat ban dingin, lalu periksa retakan dan paku.</p></div>
+<div><h3>Tiap minggu: oli mesin</h3><p>Panaskan mesin beberapa menit, matikan, lalu tunggu oli turun. Celupkan tongkat ukur tanpa diulir. Oli harus berada di antara ujung tongkat dan garis maksimum.</p></div>
+<div><h3>Tiap bulan: coolant dan rem</h3><p>Pastikan coolant di antara garis minimum dan maksimum, dan periksa tinggi minyak rem. Jangan membuka tutup radiator saat mesin panas.</p></div>
+<div><h3>Tiap 3 bulan: aki</h3><p>Isi ulang segera jika tegangannya di bawah 12,4 volt.</p></div>
+<div><h3>Setelah ganti oli</h3><p>Reset indikator oli di spidometer agar peringatan berikutnya tepat.</p></div>
+<div><h3>Segera ke bengkel</h3><p>Lampu suhu atau mesin menyala, rem terasa dalam, atau CVT bergetar dan berbunyi kasar. Jangan menunggu jadwal.</p></div></div></div></section>
+<section class="band soft"><div class="in"><h2>Angka penting</h2><p style="margin:8px 0 22px">Dari buku pemilik NMAX GPD155-A edisi 2020. Untuk New NMAX keluaran 2024 ke atas dan versi Turbo, cek dulu buku motor Anda.</p><div class="tot"><div><b>22 / 36 psi</b>ban depan / belakang, dingin</div><div><b>0,90 L</b>ganti oli mesin</div><div><b>0,10 L</b>oli gardan</div><div><b>0,8–0,9 mm</b>celah busi</div></div></div></section>
+</main>
+<footer class="band"><div class="in"><p id="src">Interval bawaan mengikuti tabel perawatan di <a style="color:inherit" href="https://www.yamaha-motor.co.th/docs/default-document-library/all-new-nmax--en.pdf?Status=Master&amp;sfvrsn=96dacd26_0">buku pemilik NMAX GPD155-A (Yamaha Thailand, 2020)</a>, kecuali oli mesin: buku itu menulis 4.000 km, sedangkan media otomotif menyebut 3.000 km untuk NMAX terbaru, jadi dipakai yang lebih awal. Batas 6 bulan untuk oli juga pilihan aman. Jika buku servis motor Anda berbeda, ubah lewat Atur interval. Periksa V-belt mulai 8.000 km, lalu tiap 4.000 km. Halaman ini tidak berafiliasi dengan Yamaha.</p></div></footer>
+
+<dialog id="dLog" aria-labelledby="tLog"><h2 id="tLog">Catat servis</h2><form id="fLog"><div class="two"><label for="lDate">Tanggal<input id="lDate" type="date" required></label><label for="lKm">Kilometer<input id="lKm" inputmode="numeric" required autocomplete="off"></label></div>
+<fieldset><legend>Yang dikerjakan</legend><div class="ck" id="lItems"></div></fieldset>
+<div class="two"><label for="lShop">Bengkel<input id="lShop"></label><label for="lCost">Total biaya (Rp)<input id="lCost" inputmode="numeric" autocomplete="off"></label></div><label for="lNote">Catatan<textarea id="lNote" rows="2"></textarea></label><p class="err" id="eLog" role="alert"></p><div class="acts"><button class="go">Simpan</button><button type="button" data-close>Batal</button></div></form></dialog>
+<dialog id="dSet" aria-labelledby="tSet"><h2 id="tSet">Atur interval</h2><form id="fSet"><label for="sMon">Rata-rata pemakaian per bulan (km)<input id="sMon" inputmode="numeric" placeholder="Untuk memperkirakan tanggal servis"></label><p>Isi sesuai buku servis. Nilai 0 berarti tidak dihitung.</p><div class="iv" id="sRows"></div><p class="err" id="eSet" role="alert"></p><div class="acts"><button class="go">Simpan</button><button type="button" id="bDef">Kembali ke bawaan</button><button type="button" data-close>Batal</button></div></form></dialog>
+<div id="toast" role="status" hidden><span></span><button hidden>Urungkan</button></div>
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),nf=n=>Math.round(n).toLocaleString('id-ID'),num=s=>{const d=String(s).replace(/\D/g,'');return d?+d:null};
+// id, nama, tindakan, interval km, interval bulan, km pertama
+const ITEMS=[
+['oli','Oli mesin','Ganti',3000,6,1000],['gardan','Oli gardan','Ganti',12000,0,1000],['cvt','Filter CVT','Bersihkan',4000,6],['vbelt','V-belt','Ganti',25000,0],
+['busi','Busi','Ganti',8000,0],['udara','Filter udara','Ganti',16000,0],['rem','Kampas rem','Periksa ketebalan',4000,6],['mrem','Minyak rem','Ganti',0,24],['selang','Selang rem','Ganti',0,48],
+['coolant','Coolant','Ganti',0,36],['klep','Celah klep','Periksa dan setel',8000,0],['ban','Ban dan roda','Periksa keausan',4000,6],['setir','Komstir','Beri gemuk',24000,0],['aki','Aki','Periksa tegangan',0,3]
+].map(([id,n,act,km,mo,first])=>({id,n,act,km,mo,first}));
+const PINS=[['oli',352,372,300,330],['cvt',226,390,200,338],['udara',150,150,170,240],['busi',345,170,330,300],['coolant',428,226,420,300],['rem',610,384,572,338],['ban',62,384,130,338]];
+$('wheels').innerHTML=[138,572].map(x=>`<circle cx="${x}" cy="338" r="68" fill="#0c1130"/><circle cx="${x}" cy="338" r="46" fill="#5b66a0"/><circle cx="${x}" cy="338" r="40" fill="#1b2150"/>${[0,72,144,216,288].map(a=>`<path d="M${x-5} 334L${x-3} 298h6L${x+5} 334Z" fill="#c9d2f7" transform="rotate(${a} ${x} 338)"/>`).join('')}<circle cx="${x}" cy="338" r="20" fill="none" stroke="#a4afd9" stroke-width="5"/><circle cx="${x}" cy="338" r="8" fill="#ff6a3d"/>`).join('');
+let moto={km:null,mon:null,iv:{}},logs=[],loaded=false,col=null,db=null,base='',editId=null,tt;
+const iso=(d=new Date())=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const pd=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)},fd=d=>d.toLocaleDateString('id-ID',{day:'numeric',month:'short',year:'numeric'});
+const addMo=(d,m)=>{const r=new Date(d.getFullYear(),d.getMonth()+m,1);r.setDate(Math.min(d.getDate(),new Date(r.getFullYear(),r.getMonth()+1,0).getDate()));return r};
+const iv=i=>moto.iv?.[i.id]||{km:i.km,mo:i.mo};
+function calc(i){
+ const v=iv(i),last=logs.filter(l=>l.items?.includes(i.id)).sort((a,b)=>b.km-a.km||b.date.localeCompare(a.date))[0],o={i,v,last,cls:'',pct:0,rank:9,txt:'Belum ada catatan',sub:''};
+ if(moto.km==null&&!last)return o;
+ const km=moto.km??last.km,today=pd(iso());let p=[];
+ if(v.km){const from=last?last.km:0,due=last?from+v.km:(i.first&&km<=i.first?i.first:Math.max(1,Math.ceil(km/v.km))*v.km),left=due-km,span=last?v.km:Math.min(v.km,due);
+  p.push({n:left/((moto.mon||800)/30.4),f:1-left/span,late:left<=0,soon:left<=Math.min(500,v.km*.15),t:left<0?`Lewat ${nf(-left)} km`:left===0?'Waktunya sekarang':`${nf(left)} km lagi`,s:`di ${nf(due)} km`+(moto.mon&&left>0?`, sekitar ${fd(new Date(today.getTime()+left/moto.mon*30.4*864e5))}`:'')})}
+ if(v.mo&&last){const st=pd(last.date),due=addMo(st,v.mo),left=Math.round((due-today)/864e5);p.push({n:left,f:1-left/Math.max(1,(due-st)/864e5),late:left<=0,soon:left<=21,t:left<0?`Lewat ${nf(-left)} hari`:left===0?'Waktunya hari ini':left>60?`${Math.floor(left/30.4)} bulan lagi`:`${left} hari lagi`,s:`paling lambat ${fd(due)}`})}
+ if(!p.length)return o;
+ p.sort((a,b)=>a.n-b.n);const w=p[0],late=p.some(x=>x.late),soon=p.some(x=>x.soon);
+ o.cls=late?'late':soon?'soon':'ok';o.pct=Math.max(2,Math.min(100,w.f*100));o.rank=late?0:soon?1:2;o.n=w.n;o.txt=w.t;o.sub=p.map(x=>x.s).join(' atau ');if(!last)o.sub+=' (perkiraan, belum ada catatan)';return o}
+const every=v=>[v.km&&`${nf(v.km)} km`,v.mo&&`${v.mo} bulan`].filter(Boolean).join(' atau ')||'tidak dihitung';
+function draw(){
+ const c=ITEMS.map(calc),by=Object.fromEntries(c.map(x=>[x.i.id,x]));
+ if(document.activeElement!==$('odo'))$('odo').value=moto.km==null?'':nf(moto.km);
+ const late=c.filter(x=>x.cls==='late'),soon=c.filter(x=>x.cls==='soon'),next=c.filter(x=>x.cls==='ok').sort((a,b)=>a.n-b.n)[0],names=a=>a.map(x=>x.i.n).join(', ');
+ $('lead').textContent=moto.km==null?'Isi angka kilometer di spidometer untuk melihat servis berikutnya.':late.length?`Waktunya servis: ${names(late)}.`:soon.length?`Sebentar lagi: ${names(soon)}.`:next?`Belum ada yang mendesak. Berikutnya ${next.i.n.toLowerCase()}, ${next.txt}.`:'Belum ada jadwal yang bisa dihitung.';
+ $('pins').innerHTML=PINS.map(([id,x,y,tx,ty])=>{const s=by[id],lb=id==='cvt'?'CVT':s.i.n,w=lb.length*10.5+44,X=Math.max(2,Math.min(698-w,x-w/2)),f={late:'#e0360f',soon:'#e09a00',ok:'#1431c8'}[s.cls]||'#8d99cf';return `<g class="pin" data-id="${id}" tabindex="0" role="button" aria-label="${s.i.n}: ${esc(s.txt)}"><path d="M${x} ${y}L${tx} ${ty}" stroke="#fff" stroke-width="2.5"/><circle cx="${tx}" cy="${ty}" r="6" fill="${f}" stroke="#fff" stroke-width="2.5"/><rect x="${X}" y="${y-18}" width="${w}" height="36" rx="8" fill="#fff"/><circle cx="${X+17}" cy="${y}" r="7" fill="${f}"/><text x="${X+31}" y="${y+6}">${lb}</text></g>`}).join('');
+ $('rows').innerHTML=c.sort((a,b)=>a.rank-b.rank||(a.n??0)-(b.n??0)).map(x=>`<div class="row ${x.cls}" id="r-${x.i.id}" tabindex="-1"><div><h3>${x.i.n}</h3><small>${x.i.act} tiap ${every(x.v)}</small></div><div class="m"><div class="bar"><i style="width:${x.pct}%"></i></div><span class="st">${esc(x.txt)}</span><small>${esc(x.sub||(x.v.km?'Isi kilometer di atas':'Catat servis terakhir agar tanggalnya dihitung'))}</small></div><button data-do="${x.i.id}" aria-label="Catat ${x.i.n}">Catat</button></div>`).join('');
+ drawLogs()}
+const nm=l=>(l.items||[]).map(k=>ITEMS.find(i=>i.id===k)?.n).filter(Boolean).join(', ')||'Servis lain';
+const sorted=()=>[...logs].sort((a,b)=>b.date.localeCompare(a.date)||b.km-a.km);
+function drawLogs(){
+ const q=$('q').value.toLowerCase().trim(),a=sorted().filter(l=>!q||[nm(l),l.shop,l.note].join(' ').toLowerCase().includes(q)),y=String(new Date().getFullYear()),sum=x=>x.reduce((t,l)=>t+(l.cost||0),0);
+ $('tot').innerHTML=logs.length?`<div><b>Rp${nf(sum(logs.filter(l=>l.date.startsWith(y))))}</b>biaya tahun ${y}</div><div><b>Rp${nf(sum(logs))}</b>total biaya</div><div><b>${logs.length}</b>servis tercatat</div>`:'';
+ $('bCopy').disabled=!logs.length;
+ $('logs').innerHTML=a.map(l=>`<div class="log"><div><b>${esc(fd(pd(l.date)))}</b><small>${nf(l.km)} km</small></div><div><h3>${esc(nm(l))}</h3><small>${esc([l.shop,l.cost?'Rp'+nf(l.cost):'',l.note].filter(Boolean).join(' · '))}</small></div><div class="acts"><button data-edit="${esc(l.id)}">Ubah</button><button data-del="${esc(l.id)}">Hapus</button></div></div>`).join('')||`<p>${logs.length?'Tidak ada catatan yang cocok.':'Belum ada catatan. Mulai dari servis terakhir yang Anda ingat, agar jadwal di atas dihitung dari situ.'}</p>`}
+function toast(t,undo){const e=$('toast'),b=e.querySelector('button');e.firstElementChild.textContent=t;b.hidden=!undo;b.onclick=()=>{e.hidden=true;undo()};e.hidden=false;clearTimeout(tt);tt=setTimeout(()=>e.hidden=true,7000)}
+let chain=Promise.resolve(),local=false;
+// mode mandiri (GitHub Pages): data disimpan di browser ini
+const KEY='servis-nmax',store=(m,L)=>localStorage.setItem(KEY,JSON.stringify({motor:m,logs:L}));
+function clean(d){if(!d||typeof d!=='object'||!Array.isArray(d.logs))throw new Error('format');const m=d.motor||{},n=v=>Number.isFinite(+v)&&+v>=0?+v:0,V={};
+ for(const i of ITEMS){const v=m.iv?.[i.id];if(v)V[i.id]={km:n(v.km),mo:n(v.mo)}}
+ return[{km:m.km==null?null:n(m.km),mon:m.mon?n(m.mon):null,iv:V},d.logs.filter(l=>l&&/^\d{4}-\d\d-\d\d$/.test(l.date)).map((l,k)=>({id:String(l.id||'log-'+k),date:l.date,km:n(l.km),items:Array.isArray(l.items)?l.items.map(String):[],shop:String(l.shop||''),cost:n(l.cost),note:String(l.note||'')}))]}
+$('bSave').onclick=async()=>{const f=new File([JSON.stringify({motor:moto,logs},null,1)],`servis-nmax-${iso()}.json`,{type:'application/json'});
+ try{if(matchMedia('(pointer:coarse)').matches&&navigator.canShare?.({files:[f]}))return await navigator.share({files:[f]})}catch(e){if(e.name==='AbortError')return}
+ const a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=f.name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),9000)};
+$('bLoad').onclick=()=>$('fLoad').click();
+$('fLoad').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;const old=[moto,logs];try{const[m,L]=clean(JSON.parse(await f.text()));store(m,L);moto=m;logs=L;draw();toast(`${L.length} catatan dipulihkan.`,()=>{store(...old);[moto,logs]=old;draw()})}catch{toast('File cadangan tidak bisa dibaca.')}};
+function put(key,val){ // val null = hapus
+ if(!loaded)return Promise.reject(new Error('Data belum termuat'));
+ const run=async()=>{if(db){const d=db.doc(base+'/'+key);await(val?d.set(val):d.delete())}
+  let m=moto,L=logs;if(key==='motor')m=val;else{L=logs.filter(l=>l.id!==key);if(val)L.push({...val,id:key})}
+  if(local)store(m,L);moto=m;logs=L;draw()};
+ return chain=chain.catch(()=>{}).then(run)}
+const fail=()=>toast('Gagal menyimpan. Coba lagi.');
+$('fOdo').onsubmit=async e=>{e.preventDefault();const n=num($('odo').value),old=moto;if(n==null||n>999999)return toast('Isi angka kilometer yang benar.');$('odo').blur();try{await put('motor',{...moto,km:n});toast(`Kilometer: ${nf(n)}`,old.km==null?null:()=>put('motor',{...moto,km:old.km}).catch(fail))}catch{fail()}};
+for(const id of['odo','lKm','lCost'])$(id).addEventListener('input',e=>{const n=num(e.target.value);e.target.value=n==null?'':nf(n)});
+$('lItems').innerHTML=ITEMS.map(i=>`<label for="k-${i.id}"><input type="checkbox" id="k-${i.id}" value="${i.id}">${i.n}</label>`).join('');
+const checks=()=>[...$('lItems').querySelectorAll('input')];
+function openLog(l,pre){editId=l?.id||null;$('tLog').textContent=l?'Ubah catatan':'Catat servis';$('lDate').value=l?.date||iso();$('lDate').max=iso();$('lKm').value=l||moto.km!=null?nf(l?.km??moto.km):'';$('lShop').value=l?.shop??sorted()[0]?.shop??'';$('lCost').value=l?.cost?nf(l.cost):'';$('lNote').value=l?.note||'';checks().forEach(c=>c.checked=(l?.items||pre||[]).includes(c.value));$('eLog').textContent='';$('dLog').showModal()}
+$('fLog').onsubmit=async e=>{e.preventDefault();const km=num($('lKm').value),items=checks().filter(c=>c.checked).map(c=>c.value),note=$('lNote').value.trim();
+ if(km==null||km>999999)return $('eLog').textContent='Isi kilometer yang benar.';if(!items.length&&!note)return $('eLog').textContent='Pilih minimal satu pekerjaan, atau tulis catatan.';
+ const b=e.submitter;if(b)b.disabled=true;try{await put(editId||'log-'+Date.now().toString(36),{date:$('lDate').value,km,items,shop:$('lShop').value.trim(),cost:num($('lCost').value)||0,note});if(moto.km==null||km>moto.km)await put('motor',{...moto,km});$('dLog').close();toast('Servis tersimpan.')}catch{$('eLog').textContent='Gagal menyimpan. Coba lagi.'}finally{if(b)b.disabled=false}};
+function fillSet(def){$('sRows').innerHTML='<b>Komponen</b><b>km</b><b>bulan</b>'+ITEMS.map(i=>{const v=def?i:iv(i);return `<span>${i.n}</span><input id="v-${i.id}-km" inputmode="numeric" aria-label="${i.n}, km" value="${+v.km||0}"><input id="v-${i.id}-mo" inputmode="numeric" aria-label="${i.n}, bulan" value="${+v.mo||0}">`}).join('')}
+const openSet=()=>{fillSet();$('sMon').value=moto.mon||'';$('eSet').textContent='';$('dSet').showModal()};
+$('bSet').onclick=openSet;$('bDef').onclick=()=>fillSet(true);$('bLog').onclick=()=>openLog();
+$('fSet').onsubmit=async e=>{e.preventDefault();const o={};for(const i of ITEMS){const km=num($(`v-${i.id}-km`).value)||0,mo=num($(`v-${i.id}-mo`).value)||0;if(km>200000||mo>240)return $('eSet').textContent=`Interval ${i.n} terlalu besar.`;if(km!==i.km||mo!==i.mo)o[i.id]={km,mo}}
+ try{await put('motor',{...moto,iv:o,mon:num($('sMon').value)});$('dSet').close();toast('Interval tersimpan.')}catch{$('eSet').textContent='Gagal menyimpan. Coba lagi.'}};
+document.addEventListener('click',e=>{const t=e.target.closest('[data-close],[data-do],[data-edit],[data-del],.pin');if(!t)return;
+ if('close' in t.dataset)t.closest('dialog').close();else if(t.dataset.do)openLog(null,[t.dataset.do]);else if(t.dataset.edit)openLog(logs.find(l=>l.id===t.dataset.edit));
+ else if(t.dataset.del){const l=logs.find(x=>x.id===t.dataset.del);if(!l)return;const{id,...v}=l;put(id,null).then(()=>toast('Catatan dihapus.',()=>put(id,v).catch(fail)),fail)}
+ else jump(t.dataset.id)});
+function jump(id){const r=$('r-'+id);r.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});r.focus({preventScroll:true})}
+$('pins').addEventListener('keydown',e=>{const p=e.target.closest('.pin');if(p&&(e.key==='Enter'||e.key===' ')){e.preventDefault();jump(p.dataset.id)}});
+$('q').oninput=drawLogs;
+$('bCopy').onclick=async()=>{try{await navigator.clipboard.writeText(['Tanggal\tKm\tPekerjaan\tBengkel\tBiaya\tCatatan',...sorted().map(l=>[l.date,l.km,nm(l),l.shop,l.cost,l.note].map(s=>String(s??'').replace(/\s+/g,' ')).join('\t'))].join('\n'));toast('Riwayat disalin, bisa ditempel ke spreadsheet.')}catch{toast('Browser menolak menyalin.')}};
+const note=t=>{$('note').textContent=t||'';$('note').hidden=!t},lock=b=>['bOdo','bLog','bSet'].forEach(i=>$(i).disabled=b);
+// simpan isian dialog bila halaman dimuat ulang
+let pend=null;
+const vals=()=>{const d=document.querySelector('dialog[open]');return d?{d:d.id,editId,f:[...d.querySelectorAll('input,textarea')].map(e=>[e.id,e.type==='checkbox'?e.checked:e.value])}:{}};
+const restore=()=>{if(!pend?.d)return;const s=pend;pend=null;s.d==='dSet'?openSet():openLog(logs.find(l=>l.id===s.editId));for(const[i,v]of s.f){const e=$(i);if(e)e.type==='checkbox'?e.checked=v:e.value=v}};
+const ready=()=>{loaded=true;lock(false);note('');restore()};
+async function boot(){
+ draw();lock(true);const none=()=>{ready();note('Penyimpanan tidak tersedia di tampilan ini. Isian sekarang hilang saat halaman ditutup.')};
+ if(!window.claude?.use){try{const t=localStorage.getItem(KEY);if(t)[moto,logs]=clean(JSON.parse(t));store(moto,logs)}catch{return none()}
+  local=true;$('bSave').hidden=$('bLoad').hidden=false;draw();ready();if(/iPhone|iPad/.test(navigator.userAgent)&&!navigator.standalone)note('Di iPhone: ketuk Bagikan, lalu Tambah ke Layar Utama. Buka dan isi catatan dari ikon itu, karena Safari dapat menghapus data situs yang lama tidak dibuka.');return}
+ const timer=setTimeout(()=>note('Data belum bisa dimuat. Periksa koneksi, lalu buka ulang halaman ini.'),10000);
+ try{const[d,u]=await Promise.all([claude.use('db'),claude.use('user')]);const id=u&&await u.id();if(!d||!id){clearTimeout(timer);return none()}
+  base='data/users/'+id;db=d;
+  db.collection(base).onSnapshot(s=>{const L=[];let m=null;s.docs.forEach(x=>{const v=x.data();if(x.id==='motor')m=v;else if(x.id.startsWith('log-')&&/^\d{4}-\d\d-\d\d$/.test(v.date))L.push({...v,km:+v.km||0,cost:+v.cost||0,id:x.id})});
+   logs=L;moto={km:null,mon:null,iv:{},...m};draw();if(!s.metadata?.fromCache){clearTimeout(timer);if(!loaded)ready()}},()=>{clearTimeout(timer);note('Data tidak bisa dimuat. Buka ulang halaman ini.')});
+ }catch{clearTimeout(timer);note('Data tidak bisa dimuat. Buka ulang halaman ini.')}}
+window.claude?.hot?.snapshot(vals);
+const start=d=>{pend=d;boot()};
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script></body></html>
